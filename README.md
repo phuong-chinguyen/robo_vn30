@@ -54,6 +54,3 @@ Kiểm lại tên hai cột doanh thu trong `cau_hinh.yaml > casi`.
 - vnstock chỉ trả giá điều chỉnh: `Gia_tho_cuoi` đang tạm bằng giá điều chỉnh, cần nguồn giá thô cho định giá và số lô.
 - Đưa lên Internet: tạo kho GitHub riêng tư, đẩy mã, vào share.streamlit.io chọn kho và `app.py`.
 
-## Khai báo công cụ AI
-
-Mã được dựng với trợ giúp của Claude (Anthropic). Nhóm tự chạy lại `pytest` và kiểm các mốc trước khi dùng.
