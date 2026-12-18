@@ -1,0 +1,33 @@
+2026-12-15 12:07:08,807 Tham số: {"che_do": "hoc_phan", "cua_so_thang": 36, "trong_so": {"chat_luong": 0.4, "dinh_gia": 0.3, "dong_luong": 0.3}, "so_ma": {"toi_da": 5, "toi_thieu_toan_ro": 3, "toi_thieu_nganh": 1}, "ho_so": {"Thận trọng": {"tran_cp": 0.2, "tran_ma": 0.1, "tran_var": 0.03}, "Cân bằng": {"tran_cp": 0.5, "tran_ma": 0.15, "tran_var": 0.06}, "Tăng trưởng": {"tran_cp": 0.8, "tran_ma": 0.2, "tran_var": 0.095}}, "ma10": {"so_thang": 10, "he_so_khi_duoi": 0.5}, "chi_phi": {"phi": 0.0015, "thue_ban": 0.001, "thue_co_tuc": 0.05}, "do_tre_bctc": {"quy_ngay": 45, "nam_ngay": 90, "quy4_theo_nam": true}, "von_mau": 100000000}
+2026-12-15 12:07:11,038 Nạp tệp học phần: 60 tháng x 784 mã, 2016-01 tới 2020-12.
+2026-12-15 12:07:11,038 Chế độ học phần: không có giá ngày, BCTC và thanh khoản; chỉ chấm được nhóm động lượng. Giá tham chiếu là giá giả định của học phần.
+2026-12-15 12:07:11,040 Kiểm dữ liệu: 15 mã không có trong dữ liệu lợi suất: BCM, DGC, GVR, HDB, LPB, PLX, SAB, SSB, TCB, TPB, VHM, VIB, VJC, VPB, VRE.
+2026-12-15 12:07:11,071 Độ phủ tháng cuối: {'Thang': '2020-12', 'So_ma_ro': 30, 'Co_trong_du_lieu': 15, 'Co_gia_thang': 15, 'Du_cua_so': 15}
+2026-12-15 12:07:11,201 Chưa có tệp CASI trong du_lieu/: bỏ qua mốc CASI.
+2026-12-15 12:07:11,203 Mốc học phần: {'Rm_12_2020': 0.1005, 'Rm_nam_2020': 0.1487, 'Rf_12_2020': 0.002, 'RS_ACB_12_2020': 59.0, 'GanDinh_ACB_12_2020': 0.9228, 'MA10_12_2020': 873.889, 'MA10_3_2020': 933.412, 'RS_ACB_3_2020': 25.0, 'So_thang_M_tat': 18.0}
+2026-12-15 12:07:11,217 Tháng 2020-12: 14 mã qua cổng, 14 mã có điểm.
+2026-12-15 12:07:11,307 Tư vấn hồ sơ mẫu:
+                HoSoMau        HoSo  SoMa      TienMat
+  A - cần vốn sau 2 năm  Thận trọng     5  80109108.35
+  B - cần vốn sau 4 năm    Cân bằng     5  54202606.80
+  C - cần vốn sau 8 năm Tăng trưởng     5  28156696.45
+D - cần vốn sau 8 tháng    Tạm dừng     0 100000000.00
+2026-12-15 12:07:11,959 Hậu kiểm VaR Thận trọng (B2): 1/24 tháng vượt.
+2026-12-15 12:07:12,426 Hậu kiểm VaR Cân bằng (B2): 1/24 tháng vượt.
+2026-12-15 12:07:12,889 Hậu kiểm VaR Tăng trưởng (B2): 1/24 tháng vượt.
+2026-12-15 12:07:12,936 Tổng hợp kiểm thử:
+       HoSo PhuongAn  LoiSuatLuyKe  BienDongNam  Sharpe  SutGiamToiDa  TyTrongCP_TB
+ Thận trọng       B0        0.1105       0.0530  0.3096       -0.0462        0.2000
+ Thận trọng       B1        0.1089       0.0660  0.2503       -0.0718        0.2000
+ Thận trọng       B2        0.1193       0.0382  0.5153       -0.0325        0.1542
+ Thận trọng       B3        0.1102       0.0367  0.4261       -0.0347        0.1542
+   Cân bằng       B0        0.1498       0.1328  0.3104       -0.1330        0.5000
+   Cân bằng       B1        0.1388       0.1650  0.2512       -0.1873        0.5000
+   Cân bằng       B2        0.1709       0.0951  0.4837       -0.0971        0.3787
+   Cân bằng       B3        0.1469       0.0927  0.3825       -0.1060        0.3787
+Tăng trưởng       B0        0.1748       0.2126  0.3109       -0.2182        0.8000
+Tăng trưởng       B1        0.1441       0.2640  0.2518       -0.2979        0.8000
+Tăng trưởng       B2        0.2165       0.1519  0.4752       -0.1615        0.6033
+Tăng trưởng       B3        0.1812       0.1486  0.3830       -0.1745        0.6033
+ Tham chiếu VN-Index        0.2368       0.2741  0.3921       -0.3367        1.0000
+2026-12-15 12:07:12,936 Xong. Nhật ký: /home/claude/robo_vn30/nhat_ky/chay_20261215_120708.log

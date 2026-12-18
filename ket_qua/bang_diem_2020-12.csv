@@ -1,0 +1,31 @@
+﻿Ma,Nhom,Nganh,GTGD_ty,DuDieuKien,LyDoLoai,DongLuong,ROE,ROA,TangTruong,NoVayVCSH,PE,PB,KyBCTC,DiemDongLuong,DiemChatLuong,DiemDinhGia,DiemTong,GhiChuDiem
+SHB,Ngân hàng,Ngân hàng,,True,,0.9701516751874419,,,,,,,,100.0,,,100.0,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+MSN,Phi tài chính,Tiêu dùng và bán lẻ,,True,,0.3643362529730181,,,,,,,,92.3076923076923,,,92.3076923076923,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+HPG,Phi tài chính,Vật liệu và hóa chất,,True,,0.2917514841447939,,,,,,,,84.61538461538461,,,84.61538461538461,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+CTG,Ngân hàng,Ngân hàng,,True,,0.20778772933369938,,,,,,,,76.92307692307692,,,76.92307692307692,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+STB,Ngân hàng,Ngân hàng,,True,,0.12250225698802741,,,,,,,,69.23076923076923,,,69.23076923076923,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+ACB,Ngân hàng,Ngân hàng,,True,,-0.00038476586883340325,,,,,,,,61.53846153846154,,,61.53846153846153,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+MWG,Phi tài chính,Tiêu dùng và bán lẻ,,True,,-0.07529198733618225,,,,,,,,53.84615384615385,,,53.84615384615385,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+VCB,Ngân hàng,Ngân hàng,,True,,-0.11673714012573655,,,,,,,,46.15384615384615,,,46.15384615384615,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+FPT,Phi tài chính,Công nghệ,,True,,-0.1463227665328264,,,,,,,,38.46153846153846,,,38.46153846153846,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+VNM,Phi tài chính,Tiêu dùng và bán lẻ,,True,,-0.15434197327342036,,,,,,,,30.76923076923077,,,30.769230769230766,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+MBB,Ngân hàng,Ngân hàng,,True,,-0.16926929044479067,,,,,,,,23.076923076923077,,,23.076923076923077,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+VIC,Phi tài chính,Bất động sản,,True,,-0.17878229504859766,,,,,,,,15.384615384615385,,,15.384615384615383,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+GAS,Phi tài chính,Năng lượng,,True,,-0.2180212595845038,,,,,,,,7.6923076923076925,,,7.692307692307692,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+BID,Ngân hàng,Ngân hàng,,True,,-0.24860084944555894,,,,,,,,0.0,,,0.0,"thiếu nhóm chat_luong, dinh_gia; chia lại trọng số"
+BCM,Phi tài chính,Bất động sản,,False,không có trong dữ liệu,,,,,,,,,,,,,
+DGC,Phi tài chính,Vật liệu và hóa chất,,False,không có trong dữ liệu,,,,,,,,,,,,,
+GVR,Phi tài chính,Vật liệu và hóa chất,,False,không có trong dữ liệu,,,,,,,,,,,,,
+HDB,Ngân hàng,Ngân hàng,,False,không có trong dữ liệu,,,,,,,,,,,,,
+LPB,Ngân hàng,Ngân hàng,,False,không có trong dữ liệu,,,,,,,,,,,,,
+PLX,Phi tài chính,Năng lượng,,False,không có trong dữ liệu,,,,,,,,,,,,,
+SAB,Phi tài chính,Tiêu dùng và bán lẻ,,False,không có trong dữ liệu,,,,,,,,,,,,,
+SSB,Ngân hàng,Ngân hàng,,False,không có trong dữ liệu,,,,,,,,,,,,,
+SSI,Ngoài phạm vi,Chứng khoán,,False,công ty chứng khoán/bảo hiểm cần bộ chỉ tiêu riêng,-0.1124815938756496,,,,,,,,,,,,
+TCB,Ngân hàng,Ngân hàng,,False,không có trong dữ liệu,,,,,,,,,,,,,
+TPB,Ngân hàng,Ngân hàng,,False,không có trong dữ liệu,,,,,,,,,,,,,
+VHM,Phi tài chính,Bất động sản,,False,không có trong dữ liệu,,,,,,,,,,,,,
+VIB,Ngân hàng,Ngân hàng,,False,không có trong dữ liệu,,,,,,,,,,,,,
+VJC,Phi tài chính,Vận tải,,False,không có trong dữ liệu,,,,,,,,,,,,,
+VPB,Ngân hàng,Ngân hàng,,False,không có trong dữ liệu,,,,,,,,,,,,,
+VRE,Phi tài chính,Bất động sản,,False,không có trong dữ liệu,,,,,,,,,,,,,

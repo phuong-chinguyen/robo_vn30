@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+scikit-learn
+openpyxl
+pyyaml
+streamlit
+matplotlib
+jinja2
+pytest

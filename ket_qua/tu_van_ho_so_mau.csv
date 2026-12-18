@@ -1,0 +1,5 @@
+﻿HoSoMau,HoSo,CauQuyetDinh,TranCP,SoMa,DanhMuc,TienMat,VaR95_dong,XauP10_dong,CoSoP50_dong,TotP90_dong,CanhBao
+A - cần vốn sau 2 năm,Thận trọng,Câu 1. Thời hạn cần vốn,0.2,5,SHB:40cp MSN:152cp HPG:106cp CTG:99cp STB:54cp,80109108.35,2470511.093651192,-2048222.2354259733,132711.2112208864,2306271.423039261,
+B - cần vốn sau 4 năm,Cân bằng,Câu 1. Thời hạn cần vốn; Câu 2. Quỹ dự phòng; Câu 4. Mức lỗ chấp nhận; Câu 5. Phản ứng khi giảm 15%,0.5,5,SHB:92cp MSN:350cp HPG:244cp CTG:227cp STB:125cp,54202606.8,5938864.589782588,-4971049.641275357,48825.59071730795,5054025.845951576,Hạ giải ngân còn 92% mức ban đầu để VaR 95% không vượt 6.0% vốn.
+C - cần vốn sau 8 năm,Tăng trưởng,Câu 1. Thời hạn cần vốn; Câu 2. Quỹ dự phòng; Câu 3. Dòng tiền; Câu 4. Mức lỗ chấp nhận; Câu 5. Phản ứng khi giảm 15%,0.8,5,SHB:145cp MSN:548cp HPG:382cp CTG:356cp STB:196cp,28156696.45,9424415.080093168,-7910459.450653107,-28731.601406720856,7809704.280880944,Hạ giải ngân còn 90% mức ban đầu để VaR 95% không vượt 9.5% vốn.
+D - cần vốn sau 8 tháng,Tạm dừng,Câu 1. Thời hạn cần vốn,,0,,100000000.0,,,,,Hồ sơ tạm dừng: chưa tư vấn cổ phiếu. Vẫn có thể tra cứu mã và dùng máy tính giao dịch.

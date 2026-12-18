@@ -1,0 +1,59 @@
+# Cấu hình Robo-advisor VN30 (MFF4031 - Đề tài 4). Mọi ngưỡng đặt ở đây, không viết cứng trong mã.
+
+che_do: hoc_phan            # hoc_phan: tệp Ri, Rm, Rf 2016-2020 | vnstock: dữ liệu đã kéo về thư mục du_lieu/vnstock
+
+du_lieu:
+  tep_hoc_phan: "du_lieu/Ri, Rm, Rf 3 sàn.xlsx"
+  tep_casi: "du_lieu/MFF4031_Buoi05_SoLieuMoPhong_CASI_20261211.csv"
+  thu_muc_vnstock: "du_lieu/vnstock"
+  gia_tham_chieu: "du_lieu/gia_gia_dinh.csv"   # giá giả định của học phần (nghìn đồng); chế độ vnstock dùng giá thô cuối tháng
+
+# Rổ tham chiếu VN30 kỳ 07/2025. CẦN ĐỐI CHIẾU với công bố của HOSE trước khi chốt.
+ro_vn30: [ACB, BCM, BID, CTG, DGC, FPT, GAS, GVR, HDB, HPG, LPB, MBB, MSN, MWG, PLX,
+          SAB, SHB, SSB, SSI, STB, TCB, TPB, VCB, VHM, VIB, VIC, VJC, VNM, VPB, VRE]
+ky_ro: "07/2025"
+ngan_hang: [ACB, BID, CTG, HDB, LPB, MBB, SHB, SSB, STB, TCB, TPB, VCB, VIB, VPB]
+ngoai_pham_vi: [SSI, BVH]   # công ty chứng khoán, bảo hiểm: cần bộ chỉ tiêu riêng
+
+# Phân ngành tạm thời để lọc ngành; chế độ vnstock thay bằng phân ngành ICB kéo về.
+nganh:
+  Ngân hàng: [ACB, BID, CTG, HDB, LPB, MBB, SHB, SSB, STB, TCB, TPB, VCB, VIB, VPB]
+  Bất động sản: [BCM, VHM, VIC, VRE]
+  Vật liệu và hóa chất: [DGC, GVR, HPG]
+  Năng lượng: [GAS, PLX]
+  Tiêu dùng và bán lẻ: [MSN, MWG, SAB, VNM]
+  Công nghệ: [FPT]
+  Vận tải: [VJC]
+  Chứng khoán: [SSI]
+
+cua_so_thang: 36
+dong_luong: {tu_thang: 12, den_thang: 1}          # lợi suất từ cuối t-12 đến cuối t-1
+trong_so: {chat_luong: 0.40, dinh_gia: 0.30, dong_luong: 0.30}
+so_ma: {toi_da: 5, toi_thieu_toan_ro: 3, toi_thieu_nganh: 1}
+so_ma_toi_thieu_so_sanh: 2
+thanh_khoan: {so_phien: 20, phien_toi_thieu: 15, gtgd_trung_vi_ty: 10}
+do_tre_bctc: {quy_ngay: 45, nam_ngay: 90, quy4_theo_nam: true}
+
+ho_so:
+  Thận trọng:  {tran_cp: 0.20, tran_ma: 0.10, tran_var: 0.030}
+  Cân bằng:    {tran_cp: 0.50, tran_ma: 0.15, tran_var: 0.060}
+  Tăng trưởng: {tran_cp: 0.80, tran_ma: 0.20, tran_var: 0.095}
+ma10: {so_thang: 10, he_so_khi_duoi: 0.5}
+buoc_luoi_var: 0.01
+
+chi_phi: {phi: 0.0015, thue_ban: 0.001, thue_co_tuc: 0.05}
+von_mau: 100000000
+lo: 100
+cho_phep_lo_le: true
+
+ky_kiem_dinh:
+  hoc_phan: {bat_dau: "2019-01", ket_thuc: "2020-12", ngoai_mau_tu: "2020-01"}
+  vnstock:  {bat_dau: "2019-01", ket_thuc: "2026-11", xac_thuc_tu: "2024-12", ngoai_mau_tu: "2025-12"}
+
+casi:   # tên cột tệp mô phỏng Buổi 5 (đối chiếu lại với tệp thật)
+  eps_moi: EPS_Q4_2020
+  eps_cu: EPS_Q4_2019
+  dt_moi: DT_Q4_2020
+  dt_cu: DT_Q4_2019
+  eps_nam_dau: EPS_2017
+  eps_nam_cuoi: EPS_2020
